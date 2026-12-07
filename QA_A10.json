@@ -1,0 +1,262 @@
+[
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "cases.html",
+    "width": 1440,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "cases.html",
+    "width": 390,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "contact.html",
+    "width": 1440,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "contact.html",
+    "width": 390,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": false,
+    "dups": [],
+    "page": "fotoviewer.html",
+    "width": 1440,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": false,
+    "dups": [],
+    "page": "fotoviewer.html",
+    "width": 390,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "index.html",
+    "width": 1440,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "index.html",
+    "width": 390,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "kennis.html",
+    "width": 1440,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "kennis.html",
+    "width": 390,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "over-mij.html",
+    "width": 1440,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "over-mij.html",
+    "width": 390,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "perspectieven.html",
+    "width": 1440,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "perspectieven.html",
+    "width": 390,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "proces.html",
+    "width": 1440,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "proces.html",
+    "width": 390,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "samenwerken.html",
+    "width": 1440,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "samenwerken.html",
+    "width": 390,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "scaffold.html",
+    "width": 1440,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "scaffold.html",
+    "width": 390,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "vraagstukken.html",
+    "width": 1440,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "vraagstukken.html",
+    "width": 390,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "werkplaats.html",
+    "width": 1440,
+    "errors": []
+  },
+  {
+    "overflow": false,
+    "broken": [],
+    "model": true,
+    "dups": [],
+    "turn": true,
+    "reset": true,
+    "page": "werkplaats.html",
+    "width": 390,
+    "errors": []
+  }
+]

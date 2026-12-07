@@ -1,0 +1,80 @@
+/* Mon’ Arch | C2 Stylebook v1.3: 4 december 2026 */
+:root{--ink:#343a3c;--petrol:#163c3b;--accent:#007b80;--cyan:#30a1b7;--pale:#d2edf0;--mist:#e5efeb;--paper:#f0efe8;--line:#d6e2de;--muted:#536360;--black:#181e20;--copper:#d7ac83}
+h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;color:var(--ink);font-weight:400}
+.header .brand{display:flex;flex-direction:row;align-items:center;gap:12px;min-width:0;flex-shrink:0;text-decoration:none;line-height:1.05}
+.header .brand .brand-mark{width:53px;height:auto;display:block;transform:none;mix-blend-mode:multiply}
+.header .brand-words{display:flex;flex-direction:column;gap:4px}
+.header .brand strong{font-family:'Source Sans 3','Segoe UI',Arial,sans-serif;font-weight:800;color:#0f1415;font-size:34px;letter-spacing:-.03em;line-height:1.05}
+.header .brand .apost{font-family:'Source Serif 4',Georgia,serif;font-size:112%;line-height:1}
+.header .brand small{font-size:14px;color:var(--muted)}
+.dark h1,.dark h2,.dark h3,.workflow h2{color:#fff}
+.dark .kicker,.dark .muted,.dark .facts b{color:#a6e2e5}
+.closing h2,.section.dark.closing h2{color:var(--copper)}
+.step.done{background:var(--pale);border-color:var(--accent)}
+.legend span:nth-child(2):before{background:var(--cyan)}
+@media(max-width:850px){.header .brand .brand-mark{width:47px}.header .brand strong{font-size:32px}}
+
+/* Merkhiërarchie: besluit 4 december */
+.header .brand .brand-words{gap:4px;line-height:1.05}
+.header .brand .personal-name{font-family:'Source Sans 3','Segoe UI',Arial,sans-serif;font-weight:400;font-size:30px;color:#0f1415;letter-spacing:-.025em;white-space:nowrap;line-height:1.1}
+.header .brand .practice-name{font-family:'Source Sans 3','Segoe UI',Arial,sans-serif;font-weight:800;font-size:18px;color:#0f1415;letter-spacing:-.015em;line-height:1.15}
+@media(max-width:850px){.header .brand .personal-name{font-size:27px}.header .brand .practice-name{font-size:17px}}
+
+/* Footer: typografische signatuur, zonder beeldmerk */
+.foot{background:var(--paper);padding:24px 0;color:var(--ink)}
+.foot .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+.footer-brand{display:inline-flex;align-items:baseline;gap:9px;text-decoration:none;line-height:1.35;font-family:'Source Sans 3','Segoe UI',Arial,sans-serif;font-size:15px;letter-spacing:0;color:var(--ink)}
+.footer-brand .personal-name{font-weight:400;font-size:inherit;color:inherit}
+.footer-brand .practice-name{font-weight:800;font-size:inherit;color:inherit}
+.footer-brand .signature-divider{color:var(--accent);font-weight:400}
+.footer-brand .apost{font-family:'Source Serif 4',Georgia,serif;font-size:112%;line-height:1}
+.foot .home-link{font-size:14px;text-decoration:none;color:var(--muted)}
+.foot .home-link:hover,.footer-brand:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* v2.20: herbruikbare slotbalk. Tekst en draadmodel onafhankelijk vervangbaar. */
+section.closing.contact-band > .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,30%);gap:clamp(24px,4vw,56px);align-items:center}
+.contact-band__content{min-width:0}
+.contact-band__content > .closing-actions,.contact-band__content > .next-line{margin-top:20px}
+.contact-band__visual{width:100%;min-width:0;min-height:150px;aspect-ratio:3/2;display:grid;place-items:center;color:var(--copper)}
+.contact-band__visual > img,.contact-band__visual > svg,.contact-band__visual > canvas{display:block;width:100%;height:auto;max-height:240px;object-fit:contain}
+@media(max-width:850px){section.closing.contact-band > .wrap{grid-template-columns:minmax(0,1fr);gap:20px}.contact-band__visual{width:min(100%,300px);justify-self:center;min-height:0}.contact-band__visual:empty{display:none}}
+@media(prefers-reduced-motion:reduce){.contact-band__visual *{animation:none!important;transition:none!important}}
+
+/* v2.22: redactionele routes, consistent binnen de bestaande composities */
+.route-link{display:block;width:fit-content;max-width:100%;margin-top:12px;color:#00666a;font-weight:600;text-decoration:underline;text-underline-offset:4px;line-height:1.45;font-size:15px;overflow-wrap:anywhere}
+.dark .route-link,.contact-band .route-link{color:#fff}
+.header nav{min-width:0;justify-content:flex-end}
+@media(max-width:850px){.header nav{justify-content:flex-start}}
+/* Anchor destinations under a possibly sticky header. */
+main [id]{scroll-margin-top:24px}
+
+/* Samenwerken: dit bestaande blok heeft een lichte achtergrond. */
+.scaffold-layout .route-link{color:#00666a;grid-column:1}
+
+
+/* v2.37 / C2 v1.6: canonical header, all pages. */
+header.ma-site-header{display:block;position:static;box-sizing:border-box;width:100%;max-width:none;margin:0;padding:0;background:#fff;color:#343A3C;font:400 15px/1.35 'Source Sans 3','Segoe UI',Arial,sans-serif;border:0;border-bottom:1px solid #d5e0e1;}
+.ma-site-header .ma-header-inner{box-sizing:border-box;max-width:1220px;margin:0 auto;padding:18px 44px 0;display:block;}
+.ma-site-header .ma-header-top{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-bottom:15px;}
+.ma-site-header .ma-header-brand{display:flex;flex-flow:row nowrap;flex:0 1 auto;align-items:center;gap:16px;min-width:0;margin:0;padding:0;border:0;background:none;color:#343A3C;text-decoration:none;line-height:1.05;}
+.ma-site-header .ma-header-mark{display:block;flex:0 0 auto;width:72px;max-width:72px;height:auto;margin:0;padding:0;border:0;transform:none;mix-blend-mode:multiply;}
+.ma-site-header .ma-header-words{display:flex;flex-flow:column nowrap;gap:5px;align-items:flex-start;min-width:0;margin:0;padding:0;}
+.ma-site-header .ma-header-person{display:block;font:400 24px/1.1 'Source Sans 3','Segoe UI',Arial,sans-serif;letter-spacing:-.022em;white-space:nowrap;color:#343A3C;}
+.ma-site-header .ma-header-subline{display:flex;flex-wrap:nowrap;align-items:baseline;gap:0;line-height:1.15;}
+.ma-site-header .ma-header-practice{display:block;font:800 18px/1.15 'Source Sans 3','Segoe UI',Arial,sans-serif;letter-spacing:-.015em;white-space:nowrap;color:#343A3C;}
+.ma-site-header .ma-header-apost{font-family:'Source Serif 4',Georgia,serif;font-size:112%;line-height:1;letter-spacing:0;}
+.ma-site-header .ma-header-sep{display:block;align-self:center;width:0;height:18px;border-left:1px solid #006D7D;margin:0 10px;flex-shrink:0;}
+.ma-site-header .ma-header-tagline{font:400 14px/1.15 'Source Sans 3','Segoe UI',Arial,sans-serif;letter-spacing:.01em;color:#343A3C;white-space:nowrap;}
+.ma-site-header .ma-header-nav{display:flex;align-items:center;justify-content:flex-start;gap:8px 26px;flex-wrap:wrap;min-width:0;margin:0;padding:0;font:400 15px/1.35 'Source Sans 3','Segoe UI',Arial,sans-serif;color:#343A3C;}
+.ma-site-header .ma-header-nav.ma-nav-primary{border-top:1px solid #d5e0e1;padding:8px 0 7px;}
+.ma-site-header .ma-header-nav.ma-nav-personal{justify-content:flex-end;gap:20px;flex-shrink:0;}
+.ma-site-header .ma-header-nav a,.ma-site-header .ma-header-nav a:last-child{display:block;white-space:nowrap;margin:0;padding:4px 0;border:0;border-bottom:2px solid transparent;color:#343A3C;text-decoration:none;font:inherit;letter-spacing:normal;}
+.ma-site-header .ma-header-nav a[aria-current],.ma-site-header .ma-header-nav a:hover{color:#006D7D;border-bottom-color:#00A0B8;}
+.ma-site-header .ma-header-nav a.contact-nav{font-weight:650;color:#005361;}
+.ma-site-header .ma-header-brand:focus-visible,.ma-site-header .ma-header-nav a:focus-visible{outline:2px solid #006D7D;outline-offset:3px;}
+@media(max-width:850px){.ma-site-header .ma-header-inner{padding:16px 24px 0}.ma-site-header .ma-header-mark{width:62px;max-width:62px}.ma-site-header .ma-header-person{font-size:21px}.ma-site-header .ma-header-practice{font-size:17px}.ma-site-header .ma-header-tagline{font-size:13px}.ma-site-header .ma-header-nav{font-size:14px;gap:6px 18px}}
+@media(max-width:650px){.ma-site-header .ma-header-inner{padding:14px 18px 0}.ma-site-header .ma-header-top{flex-wrap:wrap;gap:10px;padding-bottom:9px}.ma-site-header .ma-header-nav.ma-nav-personal{justify-content:flex-start;gap:18px}.ma-site-header .ma-header-mark{width:52px;max-width:52px}.ma-site-header .ma-header-brand{gap:10px;max-width:100%}.ma-site-header .ma-header-person{font-size:20px}.ma-site-header .ma-header-practice{font-size:16px}.ma-site-header .ma-header-tagline{font-size:12px;letter-spacing:0}.ma-site-header .ma-header-sep{margin:0 7px;height:15px}.ma-site-header .ma-header-nav.ma-nav-primary{padding:7px 0}.ma-site-header .ma-header-nav{gap:3px 15px}}
+@media(max-width:350px){.ma-site-header .ma-header-inner{padding-left:12px;padding-right:12px}.ma-site-header .ma-header-mark{width:44px;max-width:44px}.ma-site-header .ma-header-practice{font-size:15px}.ma-site-header .ma-header-tagline{font-size:11px}.ma-site-header .ma-header-sep{margin:0 5px}}
+
+/* C2 v1.7: apostrof van Mon’ Arch overal in schreefletter. */
+.ma-brand-apost,.ma-site-header .ma-header-apost,.footer-brand .apost{font-family:'Source Serif 4',Georgia,serif!important;font-size:1em;line-height:inherit;font-weight:inherit;}

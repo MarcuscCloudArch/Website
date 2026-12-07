@@ -1,0 +1,50 @@
+{
+  "samenwerken.html": [
+    "proces.html",
+    "location"
+  ],
+  "kennis.html": [
+    "kennis.html",
+    "page"
+  ],
+  "scaffold.html": [
+    "proces.html",
+    "location"
+  ],
+  "over-mij.html": [
+    "over-mij.html",
+    "page"
+  ],
+  "proces.html": [
+    "proces.html",
+    "page"
+  ],
+  "index.html": [
+    "index.html",
+    "page"
+  ],
+  "vraagstukken.html": [
+    "vraagstukken.html",
+    "page"
+  ],
+  "fotoviewer.html": [
+    "werkplaats.html",
+    "location"
+  ],
+  "cases.html": [
+    "cases.html",
+    "page"
+  ],
+  "perspectieven.html": [
+    "perspectieven.html",
+    "page"
+  ],
+  "contact.html": [
+    "contact.html",
+    "page"
+  ],
+  "werkplaats.html": [
+    "werkplaats.html",
+    "page"
+  ]
+}
